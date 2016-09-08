@@ -5,3 +5,4 @@ Neste projeto, optamos por utilizar a política de **Branch de Funcionalidades**
 
 Tudo isso juntamente com a política de **Pull Request**, onde novas contribuições podem ser adicionadas ao ramo master e ajudando a prevenir eventuais problemas de compatibilidade. 
 
+# Arquitetura
