@@ -13,12 +13,11 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 #Modelo Estrutural
 
 #### Diagrama de Classes: Controle de Curso
-
-![a](http://imgur.com/H3RtLQ9)
-
-
+![Controle de Curso](http://i.imgur.com/H3RtLQ9.png)
 
 
 #### Diagrama de Classes: Controle de Alocação
+![Controle de Locação](http://i.imgur.com/OE6jWFW.png)
 
-![Controle de Locação](https://uploaddeimagens.com.br/imagens/controlealocacao-png)
+
+#Rastreabilidade de Requisitos
