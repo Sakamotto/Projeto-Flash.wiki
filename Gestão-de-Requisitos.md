@@ -12,5 +12,5 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 
 #Modelo Estrutural
 
-## Diagrama de Classes: Controle de Curso
+#### Diagrama de Classes: Controle de Curso
 
