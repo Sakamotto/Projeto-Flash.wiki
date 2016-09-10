@@ -21,5 +21,10 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 
 
 #Especificação de Requisitos
+###Requisitos Funcionais
+![Requisitos Funcionais](http://i.imgur.com/awP22db.jpg)
+
+###Regras de Negócio
+![Regras de Negócio](http://i.imgur.com/IkZetqw.jpg)
 
 #Rastreabilidade de Requisitos
