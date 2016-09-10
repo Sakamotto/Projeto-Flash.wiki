@@ -8,9 +8,10 @@
 ![Controle de Alocação](http://i.imgur.com/8LIhzXW.png)
 
 #Definição da Arquitetura de Software
-
-
 #Descrição da tecnologia utilizada
+* PostgreSql: Banco de dados relacional open-source com mais de 15 anos de desenvolvimento que ganhou status por sua confiabilidade, integridade de dados, velocidade e exatidão.
+* Java: Linguagem de programação Orientada e Objetos criada para ser multiplataforma. Podendo ser implementada de forma Web ou Desktop. Nosso foco neste projeto, será o desenvolvimento Desktop.
+* Framework OptaPlanner: É um framework de otimização matemática. Ele visa otimizar planejamento de recursos para um determinado negócio com construção Heurística e Meta-heurística de algoritmos.
 
 #Telas do sistema
 
