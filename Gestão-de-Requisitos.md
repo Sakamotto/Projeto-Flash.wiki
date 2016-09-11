@@ -30,4 +30,4 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 #Rastreabilidade de Requisitos
 A imagem abaixo mostra um grafo de dependencias de requisitos. O nó de origem é a dependência do nó de destino.
 
-![Grafo de dependência de Requisitos](http://i.imgur.com/GRNC3qa.png)
+<div style="text-align:center"><img src ="http://i.imgur.com/GRNC3qa.png" /></div>
