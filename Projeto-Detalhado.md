@@ -20,4 +20,4 @@ Abaixo o modelo conceitual do banco de dados:
 ![Modelo Conceitual](http://i.imgur.com/0qVekQV.png)
 
 Abaixo o modelo lógico do banco de dados:
-![Modelo Lógico](http://imgur.com/HgcaHMQ)
+![Modelo Lógico](http://i.imgur.com/HgcaHMQ.jpg)
