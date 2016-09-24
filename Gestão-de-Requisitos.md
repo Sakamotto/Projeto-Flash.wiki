@@ -22,10 +22,10 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 
 #Especificação de Requisitos
 ###Requisitos Funcionais
-![Requisitos Funcionais](http://i.imgur.com/awP22db.jpg)
+![Requisitos Funcionais](http://i.imgur.com/FZI2dds.jpg)
 
 ###Regras de Negócio
-![Regras de Negócio](http://i.imgur.com/IkZetqw.jpg)
+![Regras de Negócio](http://i.imgur.com/ZNYkUil.jpg)
 
 #Rastreabilidade de Requisitos
 A imagem abaixo mostra um grafo de dependencias de requisitos. O nó de origem é a dependência do nó de destino.
