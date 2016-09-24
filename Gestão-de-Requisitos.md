@@ -33,3 +33,6 @@ A imagem abaixo mostra um grafo de dependencias de requisitos. O nó de origem �
 ![Grafo de dependências de Requisitos](http://i.imgur.com/GRNC3qa.png)
 
 
+#Dicionário de Dados
+
+
