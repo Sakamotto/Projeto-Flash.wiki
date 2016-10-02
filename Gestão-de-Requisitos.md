@@ -1,3 +1,7 @@
+# Introdução
+O  propósito  do  processo  Gerência  de  Requisitos  é  gerenciar  os  requisitos  do produto e dos componentes do produto do projeto e identificar inconsistências entre os requisitos, os planos do projeto e os produtos 
+de trabalho do projeto. [MPS.BR]
+
 # Motivação
 Como já mencionado, o coordenador do curso BSI tem um grande problema na hora de distribuir a carga horária dos professores de uma determinada disciplina em um determinado espaço (laboratório/sala de aula), e precisa analisar diversos fatores internos e externos que impactam nesse processo.
 
