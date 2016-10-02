@@ -28,4 +28,5 @@ Abaixo o modelo lógico do banco de dados:
 
 ## Telas do sistema
 
-As telas do sistema está localizada nesse repostitório nesse [link](https://github.com/Sakamotto/Projeto-Flash/blob/master/01.Analise/03.Telas%20Projeto%20Flash/Tela.pdf) ou no seguinte caminho Projeto-Flash/01.Analise/03.Telas Projeto Flash/Tela.pdf.
+As telas do sistema está localizada nesse repostitório nesse [link](https://github.com/Sakamotto/Projeto-Flash/blob/master/01.Analise/03.Telas%20Projeto%20Flash/Tela.pdf) ou no seguinte caminho:
+> Projeto-Flash/01.Analise/03.Telas Projeto Flash/Tela.pdf
