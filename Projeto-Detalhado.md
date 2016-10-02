@@ -15,6 +15,9 @@
 
 #Telas do sistema
 
+Link para o protótipo das telas do sistema:
+[Prótotipo de telas](https://github.com/Sakamotto/Projeto-Flash/blob/master/01.Analise/03.Telas%20Projeto%20Flash/Tela.pdf)
+
 #Modelo do banco de dados
 Abaixo o modelo conceitual do banco de dados:
 ![Modelo Conceitual](http://i.imgur.com/0qVekQV.png)
