@@ -16,6 +16,8 @@ O coordenador de curso de Bacharelado em Sistemas de Informação do Ifes Campus
 
 #Modelo Estrutural
 
+O modelo conceitual estrutural visa capturar e descrever as informações (classes, associações e atributos) que o sistema deve representar para prover as funcionalidades do sistema. A seguir, são apresentados os diagramas de classes de cada um dos subsistemas identificados no contexto deste projeto.
+
 #### Diagrama de Classes: Controle de Curso
 ![Controle de Curso](http://i.imgur.com/H3RtLQ9.png)
 
