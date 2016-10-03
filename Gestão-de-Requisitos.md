@@ -31,9 +31,10 @@ O modelo conceitual estrutural visa capturar e descrever as informações (class
 
 #Especificação de Requisitos
 
-Os requisitos abaixo foram obtidos a partir de uma entrevista com os interessados no sistema conforme especifica o item GRE 1 do modelo de referência MPS.BR.
+Os requisitos abaixo foram obtidos a partir de uma entrevista com os interessados no sistema conforme especifica o item **GRE 1** do modelo de referência [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf).
 
-A equipe avaliou e entendeu os requisitos de forma objetiva, comprometendo-se com a implementação dos mesmos. Conforme especifica o item GRE 2 do MPS.BR.
+A equipe avaliou e entendeu os requisitos de forma objetiva, comprometendo-se com a implementação dos mesmos. Conforme especifica o item **GRE 2** do [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf).
+
 
 ###Requisitos Funcionais
 ![Requisitos Funcionais](http://i.imgur.com/FZI2dds.jpg)
