@@ -22,11 +22,11 @@ Os setores administrativos precisam de horários para cuidar dos espaços, inclu
 O modelo conceitual estrutural visa capturar e descrever as informações (classes, associações e atributos) que o sistema deve representar para prover as funcionalidades do sistema. A seguir, são apresentados os diagramas de classes de cada um dos subsistemas identificados no contexto deste projeto.
 
 #### Diagrama de Classes: Controle de Curso
-![Controle de Curso](http://i.imgur.com/H3RtLQ9.png)
+![Controle de Curso](https://github.com/Sakamotto/Projeto-Flash/blob/master/01.Analise/02.Modelo%20Conceitual/Diagrama_Classes_Analise/ControleCurso.png?raw=true)
 
 
 #### Diagrama de Classes: Controle de Alocação
-![Controle de Locação](http://i.imgur.com/OE6jWFW.png)
+![Controle de Locação](https://github.com/Sakamotto/Projeto-Flash/blob/master/01.Analise/02.Modelo%20Conceitual/Diagrama_Classes_Analise/ControleAlocacao.png?raw=true)
 
 
 #Especificação de Requisitos
