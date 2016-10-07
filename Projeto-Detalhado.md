@@ -23,7 +23,7 @@ Abaixo o modelo conceitual do banco de dados:
 ![Modelo Conceitual](http://i.imgur.com/0qVekQV.png)
 
 Abaixo o modelo lógico do banco de dados:
-![Modelo Lógico](http://i.imgur.com/HgcaHMQ.jpg)
+![Modelo Lógico](https://github.com/Sakamotto/Projeto-Flash/blob/master/02.Banco%20de%20Dados/Modelo_Logico.png?raw=true)
 
 
 ## Telas do sistema
