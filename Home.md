@@ -12,4 +12,4 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 Na parte de **Gerência de Configuração** explicamos a política de controle de versionamento que adotamos para esse projeto, incluindo aplicações de integração contínua utilizadas.
 
-Na parte de **Gestão de Requisitos** descrevemos o minimundo que descreve o contexto do problema, inserimos o modelo estrutural que foi elaborado inicialmente na etapa de análise, apresentamos a especificação de requisitos e inserimos uma imagem que descreve de forma intuitiva as dependências dos requisitos. Por último, descrevemos detalhes de dados em um Dicionário de Dados.
+Na parte de **Gestão de Requisitos**, elaboramos o minimundo que descreve o contexto do problema, o modelo estrutural na etapa de análise, a especificação de requisitos e uma imagem que descreve de forma intuitiva as dependências dos requisitos. Por último, elaboramos um Dicionário de Dados.
