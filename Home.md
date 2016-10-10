@@ -8,4 +8,8 @@ Com isso, espera-se que o cliente tenha menos esforço, mais precisão e os hor�
 
 Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
+### Organização da Wiki.
 
+Na parte de *Gerência de Configuração* explicamos a política que adotamos para esse projeto, incluindo aplicações de integração contínua.
+
+Na parte de *Gestão de Requisitos* descrevemos o minimundo que descreve o contexto do problema, inserimos o modelo estrutural que foi elaborado inicialmente na etapa de análise, apresentamos a especificação de requisitos e inserimos uma imagem que descreve de forma intuitiva as dependências dos requisitos. Por último, descrevemos detalhes de dados em um Dicionário de Dados.
