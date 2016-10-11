@@ -17,6 +17,7 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 ## Material de Apoio
 * [Engenharia de Software - Ian Sommerville](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
 * [Política de Versionamento Git](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub)
+* [MPS.BR](http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf)
 
 
 
