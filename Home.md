@@ -12,3 +12,11 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 1. **[Gerência de Configuração](https://github.com/Sakamotto/Projeto-Flash/wiki/Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)**
 2.  **[Gestão de Requisitos](https://github.com/Sakamotto/Projeto-Flash/wiki/Gest%C3%A3o-de-Requisitos)**
 3. **[Projeto Detalhado](https://github.com/Sakamotto/Projeto-Flash/wiki/Projeto-Detalhado)**
+
+
+## Material de Apoio
+* [Engenharia de Software - Ian Sommerville](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
+* [Política de Versionamento Git](https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub)
+
+
+
