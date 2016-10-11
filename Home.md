@@ -9,6 +9,8 @@ Com isso, espera-se que o cliente tenha menos esforço, mais precisão e os hor�
 Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 ### Organização da Wiki.
+1. 
+
 
 Na parte de **Gerência de Configuração** explicamos a política de controle de versionamento que adotamos para esse projeto, incluindo aplicações de integração contínua utilizadas.
 
