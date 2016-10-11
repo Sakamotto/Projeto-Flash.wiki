@@ -1,4 +1,6 @@
-# Introdução à Gestão de Qualidade
+# Gestão de Qualidade
+
+## Introdução à Gestão de Qualidade
 
 > [A qualidade de software é uma área de conhecimento da engenharia de software que objetiva garantir a qualidade do software através da definição e normatização de processos de desenvolvimento. Apesar dos modelos aplicados na garantia da qualidade de software atuarem principalmente no processo, o principal objetivo é garantir um produto final que satisfaça às expectativas do cliente, dentro daquilo que foi acordado inicialmente.](https://pt.wikipedia.org/wiki/Qualidade_de_software)
 
@@ -8,3 +10,6 @@ Como já vimos anteriormente, a MPS.BR fornece várias métricas para o processo
 * **GQA 2**: A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente;
 * **GQA 3**: Os problemas e as não-conformidades são identificados, registrados e comunicados;
 * **GQA 4**: Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário,o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução;
+
+
+## Test Drive-Development (TDD)
