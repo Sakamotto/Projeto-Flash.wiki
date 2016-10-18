@@ -13,12 +13,15 @@ Durante a implementação de uma regra para "Disciplinas do mesmo período não 
 Antes estávamos inserindo a seguinte sentença para a regra supracitada:
 
 > Alocacao($d: disciplina, $h : horario)
+
 > Alocacao(disciplina != $d, horario == $h)
 
 A sentaça acima tinha o intuito de verificar se existe 2 disciplinas distintas com o mesmo horário. Porém, tal sentença não garante que todas as possibilidades de Alocacao serão testadas. Ao invés dessa sentença, inserimos a seguinte sentença:
 
 > $alocacoes: Alocacao()
+
 > Alocacao($d: disciplina, $h : horario)
+
 > exists ( Alocacao(disciplina != $d, horario == $h) from $alocacoes )
 
 Essa nova sentença gera um conjunto de tentativas em $alocacoes e tenta fazer um match duas a duas para verificar se existem duas disciplinas em um mesmo horário.
