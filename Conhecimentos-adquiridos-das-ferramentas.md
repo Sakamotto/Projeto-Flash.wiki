@@ -3,10 +3,22 @@
 
 # OptaPlanner
 
-**Erro sutil**
 
-Durante a implementação do trabalho, desenvolvemos algumas rules em Drools. As regras contidas no arquivo DRL estavam sintaticamente corretas. Porém, os resultados não eram consistentes. Tentamos de todas as formas encontrar a solução para esse problema. A solução foi encontrada ao lermos a documentação do OptaPlanner em que dizia:
+# Drools
 
-> A problem fact is any JavaBean (POJO) with getters that does not change during planning. Implementing the interface Serializable is recommended (but not required). ([OPTAPLANNER DOCS](https://docs.optaplanner.org/6.4.0.Final/optaplanner-docs/html_single/index.html#plannerConfiguration), cap. 4.3.2. Problem Fact)
+**Aprendizado da semântica**
 
-que é recomendável que os Problem Facts implementem a interface Serializable.
+Durante a implementação de uma regra para "Disciplinas do mesmo período não podem estar alocadas no mesmo horário", estavamos com dificuldades por causa da semântica do drools. Após algumas tentativas e estudo da linguagem, entendemos como a mesma funciona.
+
+Antes estávamos inserindo a seguinte sentença para a regra supracitada:
+
+> Alocacao($d: disciplina, $h : horario)
+> Alocacao(disciplina != $d, horario == $h)
+
+A sentaça acima tinha o intuito de verificar se existe 2 disciplinas distintas com o mesmo horário. Porém, tal sentença não garante que todas as possibilidades de Alocacao serão testadas. Ao invés dessa sentença, inserimos a seguinte sentença:
+
+> $alocacoes: Alocacao()
+> Alocacao($d: disciplina, $h : horario)
+> exists ( Alocacao(disciplina != $d, horario == $h) from $alocacoes )
+
+Essa nova sentença gera um conjunto de tentativas em $alocacoes e tenta fazer um match duas a duas para verificar se existem duas disciplinas em um mesmo horário.
