@@ -10,8 +10,11 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 ## **Organização da Wiki**
 1. **[Gerência de Configuração](https://github.com/Sakamotto/Projeto-Flash/wiki/1.-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o)**
+
     1.1 [Dinâmicas de Trabalho](https://github.com/Sakamotto/Projeto-Flash/wiki/1.-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o#din%C3%A2micas-de-trabalho)
+
     1.2 [Dinâmicas de trabalho da nossa equipe](https://github.com/Sakamotto/Projeto-Flash/wiki/1.-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o#din%C3%A2mica-de-trabalho-da-nossa-equipe)
+
     1.3 [Ferramentas de Integração](https://github.com/Sakamotto/Projeto-Flash/wiki/1.-Ger%C3%AAncia-de-Configura%C3%A7%C3%A3o#ferramentas-de-integra%C3%A7%C3%A3o)
 
 2.  **[Gestão de Requisitos](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos)**
