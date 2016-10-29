@@ -15,7 +15,7 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 2.  **[Gestão de Requisitos](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos)**
 
-    Essas seção apresenta os requisitos que foram levantados na etapa de análise e as especificação de requisitos.
+    Essa seção apresenta os requisitos que foram levantados na etapa de análise e as especificação de requisitos.
 
 3. **[Projeto Detalhado](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado)**
 
