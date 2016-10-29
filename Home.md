@@ -14,11 +14,28 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
     A CM (Gerência de Configuração ou Configuration Management) é um conjunto de políticas, processos e ferramentas utilizadas para gerenciar mudanças em sistemas de software. Nessa seção apresentamos as metodologias utilizadas para essas atividades.
 
 2.  **[Gestão de Requisitos](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos)**
+
+    Essas seção apresenta os requisitos que foram levantados na etapa de análise e as especificação de requisitos.
+
 3. **[Projeto Detalhado](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado)**
+
+    Essa seção contém informações detalhadas do projeto, como diagramas exemplificando a solução, descrição de ferramentas utilizadas e outros.
+
 4. **[Gestão de Qualidade](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F))**
+
+    Essa seção apresenta os planos de qualidade utilizadas no projeto.
+
 5. **[Gestão de Projetos](https://github.com/Sakamotto/Projeto-Flash/wiki/5.-Gest%C3%A3o-de-Projetos)**
+
+    Essa seção contém informações das metodologias utilizadas para realizar a gestão do projeto.
+
 6. **[Gestão de Processos](https://github.com/Sakamotto/Projeto-Flash/wiki/6.-Gest%C3%A3o-de-Processos)**
+
+    Nessa seção descrevemos um pouco de alguns modelos de processos de software e qual modelo optamos por seguir.
+
 7. **[Outros conhecimentos adquiridos](https://github.com/Sakamotto/Projeto-Flash/wiki/Conhecimentos-adquiridos-das-ferramentas)**
+
+    Essa seção possui alguns conhecimentos práticos, conclusões e "pulos do gato" importantes que foram adquiridos durante o estudo dos conceitos e ferramentas utilizadas.
 
 ## Material de Apoio
 * [Engenharia de Software - Ian Sommerville](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
