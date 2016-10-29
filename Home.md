@@ -39,7 +39,6 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
     * [Introdução a Gestão da Qualidade](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F)#introdu%C3%A7%C3%A3o-%C3%A0-gest%C3%A3o-de-qualidade)
     * [O nosso plano de qualidade](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F)#o-nosso-plano-de-qualidade)
     * [TDD e BDD](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F)#test-drive-development-tdd)
-    * 
 
 5. **[Gestão de Projetos](https://github.com/Sakamotto/Projeto-Flash/wiki/5.-Gest%C3%A3o-de-Projetos)**
 
@@ -55,7 +54,8 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 7. **[Outros conhecimentos adquiridos](https://github.com/Sakamotto/Projeto-Flash/wiki/Conhecimentos-adquiridos-das-ferramentas)**
 
-    Essa seção possui alguns conhecimentos práticos, conclusões e "pulos do gato" importantes que foram adquiridos durante o estudo dos conceitos e ferramentas utilizadas.
+    * [OptaPlanner] (https://github.com/Sakamotto/Projeto-Flash/wiki/Conhecimentos-adquiridos-das-ferramentas#optaplanner)
+    * [Drools] (https://github.com/Sakamotto/Projeto-Flash/wiki/Conhecimentos-adquiridos-das-ferramentas#drools)
 
 ## Material de Apoio
 * [Engenharia de Software - Ian Sommerville](https://www.dropbox.com/s/1oas0qzl8gl3hgg/Ian%20Sommerville-Software%20engineering-Pearson%20%20%282011%29.pdf?dl=0)
