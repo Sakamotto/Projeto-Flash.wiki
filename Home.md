@@ -27,7 +27,6 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
     * [Minimundo](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos#minimundo)
 
     * [Requisitos de Usuário](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos#requisitos-de-usu%C3%A1rio)
-
     * [Especificação de Requisitos](https://github.com/Sakamotto/Projeto-Flash/wiki/2.-Gest%C3%A3o-de-Requisitos#especifica%C3%A7%C3%A3o-de-requisitos)
 
 
