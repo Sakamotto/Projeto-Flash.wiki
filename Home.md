@@ -23,7 +23,7 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 4. **[Gestão de Qualidade](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F))**
 
-    Essa seção apresenta os planos de qualidade utilizadas no projeto.
+    Essa seção apresenta os planos de qualidade definidos para o projeto.
 
 5. **[Gestão de Projetos](https://github.com/Sakamotto/Projeto-Flash/wiki/5.-Gest%C3%A3o-de-Projetos)**
 
