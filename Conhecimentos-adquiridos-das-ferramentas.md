@@ -1,6 +1,3 @@
-# Drools
-
-
 # OptaPlanner
 
 
