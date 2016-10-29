@@ -31,7 +31,7 @@ Utilizaremos o framework OptaPlanner desenvolvido em Java pela empresa RedHat.
 
 6. **[Gestão de Processos](https://github.com/Sakamotto/Projeto-Flash/wiki/6.-Gest%C3%A3o-de-Processos)**
 
-    Nessa seção descrevemos um pouco de alguns modelos de processos de software e qual modelo optamos por seguir.
+    Nessa seção descrevemos um pouco de alguns modelos de processos de software e qual modelo optamos seguir.
 
 7. **[Outros conhecimentos adquiridos](https://github.com/Sakamotto/Projeto-Flash/wiki/Conhecimentos-adquiridos-das-ferramentas)**
 
