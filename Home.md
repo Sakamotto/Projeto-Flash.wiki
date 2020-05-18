@@ -1,6 +1,6 @@
-#Bem vindo ao Projeto Flash!
+# Bem vindo ao Projeto Flash!
 
-O coordenador do curso Sistemas de Informação do IFES, tem muita dificuldade e trabalho para alocar professores e salas à disciplinas para cada período.
+O coordenador do curso <span style="color: red">Sistemas</span> de Informação do IFES, tem muita dificuldade e trabalho para alocar professores e salas à disciplinas para cada período.
 
 Para apoiá-lo, este projeto tem como objetivo desenvolver um software que otimize tal processo, obedecendo à restrições de horário, laboratórios disponíveis, etc ...
 
